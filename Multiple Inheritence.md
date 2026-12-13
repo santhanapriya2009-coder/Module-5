@@ -23,7 +23,29 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 6. **Output**
    - Display the results of the three operations.
 
-## 💻 Program 
-Add code here
+## 💻 Program
+import pandas as pd
+
+student_data1 = {
+    'name': ['Alice', 'Bob', 'Charlie'],
+    'score': [85, 90, 95],
+    'grade': ['B', 'A', 'A']
+}
+df1 = pd.DataFrame(student_data1)
+
+student_data2 = {
+    'name': ['David', 'Eva'],
+    'score': [88, 92],
+    'grade': ['B+', 'A']
+}
+df2 = pd.DataFrame(student_data2)
+
+combined_df = pd.concat([df1, df2], axis=0)
+
+print(combined_df)
 ## Output Example
+<img width="541" height="742" alt="image" src="https://github.com/user-attachments/assets/2346b8a9-1bb1-4d85-bbfa-328812f32c19" />
+## Result
+Successfullly wrote a Python program using Pandas to join two DataFrames along rows (row-wise concatenation) and assign all data to a new DataFrame.
+
 
