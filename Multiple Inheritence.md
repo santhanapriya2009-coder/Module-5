@@ -45,6 +45,7 @@ combined_df = pd.concat([df1, df2], axis=0)
 print(combined_df)
 ## Output Example
 <img width="541" height="742" alt="image" src="https://github.com/user-attachments/assets/2346b8a9-1bb1-4d85-bbfa-328812f32c19" />
+
 ## Result
 Successfullly wrote a Python program using Pandas to join two DataFrames along rows (row-wise concatenation) and assign all data to a new DataFrame.
 
