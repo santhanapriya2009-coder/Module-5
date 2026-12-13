@@ -11,9 +11,14 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
-
-Add code here
+import numpy as np
+array=np.array(eval(input()))
+print("og array\n",array)
+print("sorted array\n",np.sort(array,axis=0))
 
 ## Output
+<img width="625" height="422" alt="image" src="https://github.com/user-attachments/assets/178484f9-3aad-4e59-804a-3b1b6665b449" />
 
 ## Result
+Successfully wrote a NumPy program that sorts the elements in each column of a given 2D array in ascending order.
+
